@@ -57,31 +57,24 @@
 }
 
 
-/* Fix horizontal overflow in profile contact section */
-.sidebar .author__urls {
-  width: 100%;
-  max-width: 100%;
-  box-sizing: border-box;
+/* Better desktop layout proportions */
+@media (min-width: 64em) {
+  .sidebar {
+    width: 19%;
+    padding-right: 1rem;
+  }
+
+  .page {
+    width: 76%;
+    padding-left: 1.5rem;
+  }
+
+  .author__urls li {
+    white-space: normal;
+    overflow-wrap: anywhere;
+  }
+
+  .author__urls a {
+    font-size: 0.85rem;
+  }
 }
-
-.sidebar .author__urls li {
-  white-space: normal !important;
-  max-width: 100%;
-  overflow-wrap: anywhere;
-  word-break: break-word;
-}
-
-.sidebar .author__urls a {
-  white-space: normal;
-  overflow-wrap: anywhere;
-  max-width: 100%;
-  box-sizing: border-box;
-}
-
-
-/* Hide footer social links (GitHub, LinkedIn, Feed) */
-.page__footer-follow,
-.footer__links,
-.footer__social-links {
-  display: none !important;
-} 
