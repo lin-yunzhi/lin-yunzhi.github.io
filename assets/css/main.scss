@@ -4,44 +4,6 @@
 @import "minimal-mistakes/skins/default";
 @import "minimal-mistakes";
 
-/* Prevent horizontal scrolling */
-html,
-body {
-  max-width: 100%;
-  overflow-x: hidden;
-}
-
-#main,
-.page,
-.page__inner-wrap,
-.sidebar {
-  box-sizing: border-box;
-  min-width: 0;
-  max-width: 100%;
-}
-
-/* Responsive profile sidebar */
-.author__avatar img {
-  display: block;
-  width: 100%;
-  max-width: 110px;
-  height: auto;
-}
-
-.author__content {
-  max-width: 100%;
-  overflow-wrap: anywhere;
-}
-
-.author__urls {
-  max-width: 100%;
-}
-
-.author__urls li {
-  white-space: normal;
-  overflow-wrap: anywhere;
-}
-
 .sidebar {
   opacity: 1;
 }
@@ -93,6 +55,29 @@ body {
 .search__toggle-label {
   display: none !important;
 }
+
+
+/* Fix horizontal overflow in profile contact section */
+.sidebar .author__urls {
+  width: 100%;
+  max-width: 100%;
+  box-sizing: border-box;
+}
+
+.sidebar .author__urls li {
+  white-space: normal !important;
+  max-width: 100%;
+  overflow-wrap: anywhere;
+  word-break: break-word;
+}
+
+.sidebar .author__urls a {
+  white-space: normal;
+  overflow-wrap: anywhere;
+  max-width: 100%;
+  box-sizing: border-box;
+}
+
 
 /* Hide footer social links (GitHub, LinkedIn, Feed) */
 .page__footer-follow,
