@@ -18,5 +18,7 @@ I assessed suspended-mass safety risks across 90+ components using energy calcul
 ## Engineering Innovation
 I co-authored a defensive publication proposing an AI-integrated workflow for suspended-mass analysis, exploring how AI could improve workflow efficiency while maintaining engineering review and traceability.
 
+Read the defensive publication: [IP.com — IPCOM000278387](https://priorart.ip.com/IPCOM/000278387).
+
 ## Design Verification & Validation
-I supported design verification and validation by designing test fixtures, developing and executing DOEs, and analyzing experimental data. My work included electronics thermal management, center-of-gravity assessment, sensor testing, and acoustic characterization. I used the resulting data to evaluate system performance against design requirements and support compliance with ISO and IEC 60601 requirements.=
+I supported design verification and validation by designing test fixtures, developing and executing DOEs, and analyzing experimental data. My work included electronics thermal management, center-of-gravity assessment, sensor testing, and acoustic characterization. I used the resulting data to evaluate system performance against design requirements and support compliance with ISO and IEC 60601 requirements.
