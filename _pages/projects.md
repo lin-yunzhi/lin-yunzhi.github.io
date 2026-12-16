@@ -7,26 +7,6 @@ author_profile: true
 
 <div>
 
-<a href="https://lin-yunzhi.github.io/projects/" style="text-decoration: none; color: inherit;">
-
-  <img src="https://assets.robotsguide.com/images/7p2whiua/production/09fb0f2b950d1131572d214a5bea8b3d7400509c-2048x1536.jpg?w=1400&auto=format"
-       alt="Tesla Optimus humanoid robot"
-       style="width: 100%; height: auto; display: block;">
-
-  <div style="padding: 1.2rem;">
-    <h2 style="margin-top: 0; margin-bottom: 0.5rem;">Tesla — Optimus Actuators</h2>
-
-    <p style="margin: 0; font-size: 0.95rem; line-height: 1.5;">
-      Mechanical engineering work on linear actuator systems for Tesla's Optimus humanoid robot.
-    </p>
-  </div>
-
-</a>
-
-</div>
-
-<div>
-
 <a href="/projects/ge-healthcare/" style="text-decoration: none; color: inherit;">
 
   <img src="/assets/images/GEHC_Incubator.png"
