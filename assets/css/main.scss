@@ -56,25 +56,3 @@
   display: none !important;
 }
 
-
-/* Better desktop layout proportions */
-@media (min-width: 64em) {
-  .sidebar {
-    width: 19%;
-    padding-right: 1rem;
-  }
-
-  .page {
-    width: 76%;
-    padding-left: 1.5rem;
-  }
-
-  .author__urls li {
-    white-space: normal;
-    overflow-wrap: anywhere;
-  }
-
-  .author__urls a {
-    font-size: 0.85rem;
-  }
-}
